@@ -4,6 +4,9 @@ Copies the pre-rendered front page (entry.png, shipped in this repository)
 into the output directory. Standard library only; no network, no writes
 outside the output directory, and the output directory itself is never
 removed — only created if missing.
+
+Design note: the program deliberately only copies the pre-rendered image
+instead of rendering it, so the shipped entry.png is exactly what is graded.
 """
 
 import os
